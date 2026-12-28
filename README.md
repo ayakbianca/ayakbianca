@@ -45,19 +45,19 @@ A physics undergraduate interested in the intersection of science, technology, a
 <div align="center">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bianca-shaummaya-aryan/">
+  <a href="https://www.linkedin.com/in/bianca-shaummaya-aryan/" style="text-decoration:none;">
     <img height="28" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DCE7F0?style=flat-square&logo=linkedin&logoColor=536F8A"/>
   </a>
-  <a href="https://www.instagram.com/ayakbianca/">
+  <a href="https://www.instagram.com/ayakbianca/" style="text-decoration:none;">
     <img height="28" alt="Instagram" src="https://img.shields.io/badge/Instagram-E3EAF2?style=flat-square&logo=instagram&logoColor=627B98"/>
   </a>
-  <a href="mailto:biancashaummaya@gmail.com">
+  <a href="mailto:biancashaummaya@gmail.com" style="text-decoration:none;">
     <img height="28" alt="Gmail" src="https://img.shields.io/badge/Gmail-E5E9F0?style=flat-square&logo=gmail&logoColor=697D9A"/>
   </a>
-  <a href="mailto:10224020@mahasiswa.itb.ac.id">
+  <a href="mailto:10224020@mahasiswa.itb.ac.id" style="text-decoration:none;">
     <img height="28" alt="Outlook" src="https://img.shields.io/badge/Outlook-D6E4ED?style=flat-square&logo=microsoftoutlook&logoColor=536F8A"/>
   </a>
-  <a href="https://discordapp.com/users/undefinedbianca">
+  <a href="https://discordapp.com/users/ayakbianca" style="text-decoration:none;">
     <img height="28" alt="Discord" src="https://img.shields.io/badge/Discord-E1E9ED?style=flat-square&logo=discord&logoColor=5D7F91"/>
   </a>
 </p>
