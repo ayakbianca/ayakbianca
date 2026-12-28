@@ -1,19 +1,71 @@
-### Grüß gott! I'm Bianca 👋
-**3rd Year Physics Student @ Bandung Institute of Technology**
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=829BB5&height=3&section=header" />
+<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=3000&pause=1000&color=829BB5&center=true&vCenter=true&width=1200&lines=Bianca+Shaummaya+Aryan" />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF7F11&width=435&lines=👩‍💻+Data+Science;⚛️+Physics+Student;🎨+Illustration)
+**Physics Undergraduate at Bandung Institute of Technology**
+<br>
+<sub>✧ Bian ✧</sub>
 
-### How to Reach Me 📫
+<img src="https://capsule-render.vercel.app/api?type=rect&color=829BB5&height=3&section=header" />
 
-<a href="https://www.linkedin.com/in/bianca-shaummaya-aryan/"><img height ="80px" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn%20-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/></a>
-<a href = "https://www.instagram.com/ayakbianca/"><img height ="80px" alt = "Instagram" src = "https://img.shields.io/badge/Instagram-E4405F?style=flate&logo=instagram&logoColor=white"/></a>
-<a href="mailto:biancashaummaya@gmail.com"><img height ="80px" alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-<a href = "mailto:10224020@mahasiswa.itb.ac.id"><img height ="80px" alt = "Instagram" src = "https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=flat&logo=microsoft-outlook&logoColor=white"/></a>
-<a href = "https://discordapp.com/users/undefinedbianca"><img height ="1000px" alt = "Discord" src = "https://img.shields.io/badge/Discord-7289DA?style=flat&logo=discord&logoColor=white"/></a>
+</div>
 
-### Languages
+### ✧ About ✧
 
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
+A physics undergraduate interested in the intersection of science, technology, and creativity. Exploring various fields, from scientific data analysis and computational methods to digital illustration and game development.
+
+### ✧ Areas of Interest ✧
+
+- Illustration & Digital Art
+- Data Science & Data Visualization
+- Game Development & Game Design
+
+### ✧ Technical Skills ✧
+
+<p>
+  <img src="https://img.shields.io/badge/Python-DCE7F0?style=flat-square&logo=python&logoColor=536F8A"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-E3EAF2?style=flat-square&logo=cplusplus&logoColor=627B98"/>
+  <img src="https://img.shields.io/badge/NumPy-D6E4ED?style=flat-square&logo=numpy&logoColor=536F8A"/>
+  <img src="https://img.shields.io/badge/Pandas-E5E9F0?style=flat-square&logo=pandas&logoColor=697D9A"/>
+  <img src="https://img.shields.io/badge/Matplotlib-E1E9ED?style=flat-square&logo=plotly&logoColor=5D7F91"/>
+</p>
+
+### ✧ GitHub Activity ✧
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ayakbianca&theme=transparent&hide_border=true&ring=829BB5&fire=A9BBD0&currStreakLabel=829BB5&sideLabels=829BB5&dates=9AAABD" />
+
+</div>
+
+### ✧ Contact ✧
+
+<div align="center">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/bianca-shaummaya-aryan/">
+    <img height="28" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DCE7F0?style=flat-square&logo=linkedin&logoColor=536F8A"/>
+  </a>
+  <a href="https://www.instagram.com/ayakbianca/">
+    <img height="28" alt="Instagram" src="https://img.shields.io/badge/Instagram-E3EAF2?style=flat-square&logo=instagram&logoColor=627B98"/>
+  </a>
+  <a href="mailto:biancashaummaya@gmail.com">
+    <img height="28" alt="Gmail" src="https://img.shields.io/badge/Gmail-E5E9F0?style=flat-square&logo=gmail&logoColor=697D9A"/>
+  </a>
+  <a href="mailto:10224020@mahasiswa.itb.ac.id">
+    <img height="28" alt="Outlook" src="https://img.shields.io/badge/Outlook-D6E4ED?style=flat-square&logo=microsoftoutlook&logoColor=536F8A"/>
+  </a>
+  <a href="https://discordapp.com/users/undefinedbianca">
+    <img height="28" alt="Discord" src="https://img.shields.io/badge/Discord-E1E9ED?style=flat-square&logo=discord&logoColor=5D7F91"/>
+  </a>
+</p>
+
+<div align="center">
+  <img src="./Sprite-04.gif" width="160" alt="Pixel Cat">
+</div>
+
+<sub>✧ Thank you for visiting my profile ✧</sub>
+
+</div>
